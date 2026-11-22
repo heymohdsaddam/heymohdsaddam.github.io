@@ -38,13 +38,15 @@ function setupScrollReveal() {
 
   // Target elements to animate
   const targets = document.querySelectorAll(
-    ".v3-section, .bento-item, .section-title, .v3-hero__text",
+    ".v3-section, .bento-item, .skill-group, .edu-card, .section-title, .v3-hero__text",
   );
   targets.forEach((el, i) => {
     el.classList.add("reveal-on-scroll");
     // Optional: Add staggering if they are siblings (like bento items)
-    if (el.classList.contains("bento-item")) {
-      el.style.transitionDelay = `${(i % 3) * 100}ms`;
+    if (el.classList.contains("bento-item") ||
+        el.classList.contains("skill-group") ||
+        el.classList.contains("edu-card")) {
+      el.style.transitionDelay = `${(i % 4) * 85}ms`;
     }
     observer.observe(el);
   });
@@ -78,8 +80,9 @@ function renderProjects() {
     .map((proj, index) => {
       return `
             <article class="bento-item card--project" data-live-url="${proj.links.live}" onclick="navigateToProject(this)">
+                <span class="project-index">${String(index + 1).padStart(2, "0")}</span>
                 <div class="media">
-                     <img src="${proj.thumb}" alt="${proj.title}" loading="lazy" class="thumb">
+                     <img src="${proj.thumb}" alt="${proj.title}" loading="lazy" decoding="async" class="thumb">
                 </div>
                 <div class="project-body">
                     <div class="tags">
@@ -107,22 +110,38 @@ function renderSkills() {
   const marquee = document.getElementById("skills-marquee");
   if (!marquee || !PROFILE.skills) return;
 
-  // Flatten all skills into one list for the marquee
-  // PROFILE.skills is an object { languages: [], web: [], ... }
-  const allSkills = Object.values(PROFILE.skills).flat();
+  const categoryLabels = {
+    languages: "Languages",
+    java: "Java & Spring",
+    web: "Frontend",
+    backend: "Backend & APIs",
+    databases: "Databases",
+    devops: "DevOps & Cloud",
+    ai: "AI Engineering",
+    tools: "Tools & Platforms",
+    core: "Core CS",
+    coursework: "Coursework",
+  };
 
-  // Duplicate for infinite scroll smoothness
-  const skillsHTML = allSkills
+  marquee.innerHTML = Object.entries(PROFILE.skills)
     .map(
-      (skill) => `
-        <div class="mq-item">
-            <span class="v3-skill-text">${skill}</span>
-        </div>
-    `,
+      ([category, skills]) => `
+        <article class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__index">${String(
+              Object.keys(categoryLabels).indexOf(category) + 1,
+            ).padStart(2, "0")}</span>
+            <h3>${categoryLabels[category] || category}</h3>
+          </div>
+          <div class="skill-group__items">
+            ${skills
+              .map((skill) => `<span class="skill-chip">${skill}</span>`)
+              .join("")}
+          </div>
+        </article>
+      `,
     )
     .join("");
-
-  marquee.innerHTML = skillsHTML + skillsHTML; // Duplicate
 }
 
 function renderEducation() {
@@ -141,6 +160,7 @@ function renderEducation() {
 
       return `
             <div class="edu-card v3-glass">
+                <span class="edu-marker" aria-hidden="true"></span>
                 <div class="edu-header">
                     <span class="edu-year">${edu.year}</span>
                     <span class="edu-score">${scoreLabel}: ${scoreValue}</span>
@@ -165,14 +185,20 @@ function setupScrollSpy() {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           // Remove active from all
-          navLinks.forEach((link) => link.classList.remove("active"));
+          navLinks.forEach((link) => {
+            link.classList.remove("active");
+            link.removeAttribute("aria-current");
+          });
 
           // Add to current
           const id = entry.target.getAttribute("id");
           const activeLink = document.querySelector(
             `.v3-nav__link[href="#${id}"]`,
           );
-          if (activeLink) activeLink.classList.add("active");
+          if (activeLink) {
+            activeLink.classList.add("active");
+            activeLink.setAttribute("aria-current", "page");
+          }
         }
       });
     },

@@ -1,194 +1,323 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description"
-        content="Mohd Saddam - Creative Full-Stack Developer. Crafting performant, user-centric digital experiences." />
+    <meta
+      name="description"
+      content="Mohd Saddam - Creative Full-Stack Developer. Crafting performant, user-centric digital experiences."
+    />
     <title>Mohd Saddam | Creative Developer</title>
+    <link rel="preload" as="image" href="assets/img/profile-1024.png" />
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/v3.css" />
-</head>
+  </head>
 
-<body>
-
+  <body>
     <!-- Floating Navigation -->
     <nav class="v3-nav">
-        <div class="v3-nav__inner">
-            <div class="v3-nav__item">
-                <a href="#hero" class="v3-nav__link active" aria-label="Home">
-                    <svg viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round" />
-                    </svg>
-                </a>
-                <span class="v3-nav__label">Home</span>
-            </div>
-
-            <div class="v3-nav__item">
-                <a href="#work" class="v3-nav__link" aria-label="Work">
-                    <svg viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor">
-                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2" stroke-width="2" />
-                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" stroke-width="2" />
-                    </svg>
-                </a>
-                <span class="v3-nav__label">Work</span>
-            </div>
-
-            <div class="v3-nav__item">
-                <a href="#skills" class="v3-nav__link" aria-label="Skills">
-                    <svg viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor">
-                        <polyline points="16 18 22 12 16 6"></polyline>
-                        <polyline points="8 6 2 12 8 18"></polyline>
-                    </svg>
-                </a>
-                <span class="v3-nav__label">Tech</span>
-            </div>
-
-            <div class="v3-nav__item">
-                <a href="#education" class="v3-nav__link" aria-label="Education">
-                    <svg viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor">
-                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                        <path d="M6 12v5c3 3 9 3 12 0v-5" />
-                    </svg>
-                </a>
-                <span class="v3-nav__label">Edu</span>
-            </div>
-
-            <div class="v3-nav__item">
-                <a href="#contact" class="v3-nav__link" aria-label="Contact">
-                    <svg viewBox="0 0 24 24" fill="none" class="icon" stroke="currentColor">
-                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                            stroke-width="2" />
-                        <polyline points="22,6 12,13 2,6" stroke-width="2" />
-                    </svg>
-                </a>
-                <span class="v3-nav__label">Contact</span>
-            </div>
+      <div class="v3-nav__inner">
+        <div class="v3-nav__item">
+          <a
+            href="#hero"
+            class="v3-nav__link active"
+            aria-label="Home"
+            aria-current="page"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              class="icon"
+              stroke="currentColor"
+            >
+              <path
+                d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <span class="v3-nav__label">Home</span>
         </div>
+
+        <div class="v3-nav__item">
+          <a href="#work" class="v3-nav__link" aria-label="Work">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              class="icon"
+              stroke="currentColor"
+            >
+              <rect
+                x="2"
+                y="7"
+                width="20"
+                height="14"
+                rx="2"
+                ry="2"
+                stroke-width="2"
+              />
+              <path
+                d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+                stroke-width="2"
+              />
+            </svg>
+          </a>
+          <span class="v3-nav__label">Work</span>
+        </div>
+
+        <div class="v3-nav__item">
+          <a href="#skills" class="v3-nav__link" aria-label="Skills">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              class="icon"
+              stroke="currentColor"
+            >
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </a>
+          <span class="v3-nav__label">Tech</span>
+        </div>
+
+        <div class="v3-nav__item">
+          <a href="#education" class="v3-nav__link" aria-label="Education">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              class="icon"
+              stroke="currentColor"
+            >
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </a>
+          <span class="v3-nav__label">Edu</span>
+        </div>
+
+        <div class="v3-nav__item">
+          <a href="#contact" class="v3-nav__link" aria-label="Contact">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              class="icon"
+              stroke="currentColor"
+            >
+              <path
+                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                stroke-width="2"
+              />
+              <polyline points="22,6 12,13 2,6" stroke-width="2" />
+            </svg>
+          </a>
+          <span class="v3-nav__label">Contact</span>
+        </div>
+      </div>
     </nav>
 
     <!-- Main Content -->
     <main id="content">
+      <!-- Section 1: Hero (Integrated Bio) -->
+      <section id="hero" class="v3-section v3-hero">
+        <div class="v3-hero__bg">
+          <div class="blob blob--1"></div>
+          <div class="blob blob--2"></div>
+        </div>
+        <div class="container v3-hero__content">
+          <div class="v3-hero__text">
+            <div class="v3-eyebrow">
+              <span class="status-dot"></span>
+              Available for opportunities
+            </div>
+            <span class="v3-intro">Java Developer · Full-Stack Developer</span>
+            <h1 class="v3-heading">
+              <span class="line-1">Building digital</span>
+              <span class="line-2 hh-gradient">experiences.</span>
+            </h1>
+            <p class="v3-lead">
+              MCA graduate crafting
+              <span class="highlight">performant</span>, user-centric products
+              with Java, Spring Boot, and modern web technologies.
+            </p>
+            <div class="v3-actions">
+              <a href="#work" class="btn btn--primary">View Work</a>
+              <a
+                href="assets/Mohd_Saddam_CV.pdf"
+                target="_blank"
+                class="btn btn--outline"
+                >Show CV</a
+              >
+            </div>
+            <div class="v3-hero__stats" aria-label="Professional highlights">
+              <div>
+                <strong>4+</strong>
+                <span>Featured projects</span>
+              </div>
+              <div>
+                <strong>Java</strong>
+                <span>Backend focus</span>
+              </div>
+              <div>
+                <strong>8.58</strong>
+                <span>MCA CGPA</span>
+              </div>
+            </div>
+          </div>
+          <!-- Interactive 3D Card / Visual will go here via JS -->
+          <div class="v3-hero__visual">
+            <div class="hero-image-wrapper">
+              <img
+                src="assets/img/profile-1024.png"
+                alt="Mohd Saddam"
+                class="hero-img"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+                width="1024"
+                height="1024"
+              />
+              <div class="hero-glow"></div>
+            </div>
+            <div class="hero-image-meta">
+              <span class="meta-icon">✦</span>
+              <span>Code with intention</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <!-- Section 1: Hero (Integrated Bio) -->
-        <section id="hero" class="v3-section v3-hero">
-            <div class="v3-hero__bg">
-                <div class="blob blob--1"></div>
-                <div class="blob blob--2"></div>
-            </div>
-            <div class="container v3-hero__content">
-                <div class="v3-hero__text">
-                    <span class="v3-eyebrow">Hello, I'm Mohd Saddam.</span>
-                    <h1 class="v3-heading">
-                        <span class="line-1">Creative</span>
-                        <span class="line-2 hh-gradient">Developer.</span>
-                    </h1>
-                    <p class="v3-lead">
-                        I build <span class="highlight">performant</span>, user-centric web applications.
-                        Merging clean code with organic motion.
-                        Currently mastering the <strong>MERN Stack</strong> & <strong>Algorithms</strong>.
-                    </p>
-                    <div class="v3-actions">
-                        <a href="#work" class="btn btn--primary">View Work</a>
-                        <a href="assets/Mohd_Saddam_CV.pdf" target="_blank" class="btn btn--outline">Show CV</a>
-                    </div>
-                </div>
-                <!-- Interactive 3D Card / Visual will go here via JS -->
-                <div class="v3-hero__visual">
-                    <div class="hero-image-wrapper">
-                        <img src="assets/img/profile.jpeg" alt="Mohd Saddam" class="hero-img" loading="eager">
-                        <div class="hero-glow"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <!-- Section 2: Work (Bento Grid) -->
+      <section id="work" class="v3-section v3-work">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Selected work</span>
+            <h2 class="section-title">Selected Work</h2>
+            <p class="section-desc">
+              A collection of projects and experiments.
+            </p>
+            <span class="section-counter">03 Projects</span>
+          </div>
+          <div id="projects-grid" class="bento-grid">
+            <!-- Injected by main.js -->
+          </div>
+        </div>
+      </section>
 
-        <!-- Section 2: Work (Bento Grid) -->
-        <section id="work" class="v3-section v3-work">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Selected Work</h2>
-                    <p class="section-desc">A collection of projects and experiments.</p>
-                </div>
-                <div id="projects-grid" class="bento-grid">
-                    <!-- Injected by main.js -->
-                </div>
+      <!-- Section 3: Skills (Marquee) -->
+      <section id="skills" class="v3-section v3-skills">
+        <div class="container">
+          <div class="skills-heading">
+            <div>
+              <span class="section-kicker">My toolkit</span>
+              <h2 class="section-title">Tech Stack</h2>
             </div>
-        </section>
+            <span class="section-counter">10 Categories</span>
+          </div>
+        </div>
+        <div class="container">
+          <div class="skills-board" id="skills-marquee">
+            <!-- Injected by main.js -->
+          </div>
+        </div>
+      </section>
 
-        <!-- Section 3: Skills (Marquee) -->
-        <section id="skills" class="v3-section v3-skills">
-            <div class="container">
-                <h2 class="section-title text-center">Tech Stack</h2>
-            </div>
-            <div class="marquee-wrapper">
-                <div class="marquee" id="skills-marquee">
-                    <!-- Injected by main.js -->
-                </div>
-            </div>
-        </section>
+      <!-- Section 3.5: Education -->
+      <section id="education" class="v3-section v3-education">
+        <div class="container">
+          <div class="education-heading">
+            <span class="section-kicker">The journey</span>
+            <h2 class="section-title">Education</h2>
+            <p>Academic milestones and foundations.</p>
+          </div>
+          <div id="education-grid" class="edu-grid">
+            <!-- Injected by main.js -->
+          </div>
+        </div>
+      </section>
 
-        <!-- Section 3.5: Education -->
-        <section id="education" class="v3-section v3-education">
-            <div class="container">
-                <h2 class="section-title text-center">Education</h2>
-                <div id="education-grid" class="edu-grid">
-                    <!-- Injected by main.js -->
-                </div>
+      <!-- Section 4: Contact (Minimal) -->
+      <section id="contact" class="v3-section v3-contact">
+        <div class="container v3-contact__inner">
+          <span class="section-kicker">Have a project in mind?</span>
+          <h2 class="v3-contact__heading">
+            Let's build something <br /><span class="hh-gradient"
+              >extraordinary.</span
+            >
+          </h2>
+          <p class="v3-contact__text">Currently open for opportunities.</p>
+          <div class="contact-details">
+            <a href="tel:+919161596155">+91 9161596155</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:heymohdsaddam@gmail.com">heymohdsaddam@gmail.com</a>
+          </div>
+          <div class="v3-contact__links">
+            <a href="mailto:heymohdsaddam@gmail.com" class="btn btn--large"
+              >Get in Touch</a
+            >
+          </div>
+          <footer class="v3-footer">
+            <div class="social-links">
+              <a
+                href="https://github.com/heymohdsaddam"
+                target="_blank"
+                class="v3-social-link"
+                aria-label="GitHub"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/heymohdsaddam/"
+                target="_blank"
+                class="v3-social-link"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  ></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
             </div>
-        </section>
-
-        <!-- Section 4: Contact (Minimal) -->
-        <section id="contact" class="v3-section v3-contact">
-            <div class="container v3-contact__inner">
-                <h2 class="v3-contact__heading">Let's build something <br><span
-                        class="hh-gradient">extraordinary.</span></h2>
-                <p class="v3-contact__text">Currently open for opportunities.</p>
-                <div class="v3-contact__links">
-                    <a href="mailto:mohdsaddam@example.com" class="btn btn--large">Get in Touch</a>
-                </div>
-                <footer class="v3-footer">
-                    <div class="social-links">
-                        <a href="https://github.com/mdsddm" target="_blank" class="v3-social-link" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                                </path>
-                            </svg>
-                        </a>
-                        <a href="https://linkedin.com/in/mdsddm" target="_blank" class="v3-social-link"
-                            aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                </path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                    </div>
-                    <p class="copyright">&copy; 2026 Mohd Saddam.</p>
-                </footer>
-            </div>
-        </section>
-
+            <p class="copyright">&copy; 2026 Mohd Saddam.</p>
+          </footer>
+        </div>
+      </section>
     </main>
 
     <!-- Scripts -->
     <script src="assets/js/data.js"></script>
     <script src="assets/js/main.js"></script>
-</body>
-
+  </body>
 </html>
