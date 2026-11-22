@@ -10,7 +10,6 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#tech-stack)
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222?style=flat-square&logo=github&logoColor=white)](https://pages.github.com/)
 
-<img src="docs/preview.png" alt="Portfolio homepage preview" width="860" />
 
 </div>
 
