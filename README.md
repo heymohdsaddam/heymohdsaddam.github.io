@@ -27,6 +27,7 @@ All content (profile, skills, projects, education) lives in a single JavaScript 
 - **Responsive layout.** Mobile-first design with a bento-grid project showcase and a floating section navigation.
 - **Scroll-spy navigation.** The active section is highlighted as you scroll, with smooth-scroll anchors.
 - **Motion with restraint.** Scroll-reveal animations (`IntersectionObserver`), hero parallax and animated background blobs. Reduced-motion preferences are respected in the stylesheet.
+- **Liquid Glass controls.** Floating navigation and functional controls use a directional glass rim, generated SVG displacement maps, and frosted fallbacks; reading surfaces remain opaque. System light/dark and reduced-transparency preferences are supported.
 - **Project showcase.** Featured projects with tech tags, live-demo and source links.
 - **Downloadable CV.** The resume PDF is served directly from the site.
 - **Touch-aware.** Detects touch devices and adapts hover-dependent interactions.
@@ -53,8 +54,8 @@ All content (profile, skills, projects, education) lives in a single JavaScript 
 ## Tech Stack
 
 - **Markup:** semantic HTML5
-- **Styling:** modern CSS (custom properties, grid, flexbox, `backdrop-filter`, media queries), split into `base.css` (foundation) and `v3.css` (current design)
-- **Scripting:** vanilla ES6+ JavaScript (DOM APIs, `IntersectionObserver`)
+- **Styling:** modern CSS (custom properties, grid, flexbox, `backdrop-filter`, media queries) in `assets/css/style.css`
+- **Scripting:** vanilla ES6+ JavaScript (DOM APIs, `IntersectionObserver`, canvas-generated SVG displacement maps) in `assets/js/main.js`
 - **Typography:** [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
 - **Hosting:** GitHub Pages
 
